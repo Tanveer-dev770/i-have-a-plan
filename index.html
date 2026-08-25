@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>City Dash</title>
+  </head>
+  <body>
+    <!-- 3D Canvas Container -->
+    <div id="game-container"></div>
+
+    <!-- UI Overlay -->
+    <div id="ui-layer">
+      
+      <!-- Start Menu -->
+      <div id="menu-screen" class="screen">
+        <div class="panel">
+          <h1 class="game-title">CITY DASH</h1>
+          <div class="best-score-display">BEST SCORE: <span id="menu-best-score">0</span></div>
+          <button id="btn-play" class="primary-btn">PLAY</button>
+          <div class="controls-info">
+            <p>Desktop: ⬅️ ➡️ to move | ⬆️/Space to jump | ⬇️ to slide</p>
+            <p>Mobile: Swipe Left/Right/Up/Down</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- In-Game HUD -->
+      <div id="hud-screen" class="screen hidden">
+        <div class="hud-top">
+          <div class="hud-stat">
+            <span class="hud-label">SCORE</span>
+            <span id="hud-score" class="hud-value">0</span>
+          </div>
+          <div class="hud-stat">
+            <span class="hud-label">COINS</span>
+            <span id="hud-coins" class="hud-value">0</span>
+          </div>
+          <button id="btn-pause" class="icon-btn">⏸️</button>
+        </div>
+        <div class="hud-powerup hidden" id="hud-powerup">
+          <span id="powerup-name">MAGNET</span>
+          <div class="powerup-bar"><div class="powerup-fill" id="powerup-fill"></div></div>
+        </div>
+      </div>
+
+      <!-- Pause Menu -->
+      <div id="pause-screen" class="screen hidden">
+        <div class="panel">
+          <h2>PAUSED</h2>
+          <button id="btn-resume" class="primary-btn">RESUME</button>
+          <button id="btn-restart" class="secondary-btn">RESTART</button>
+        </div>
+      </div>
+
+      <!-- Game Over Screen -->
+      <div id="game-over-screen" class="screen hidden">
+        <div class="panel">
+          <h2>GAME OVER</h2>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-label">SCORE</span>
+              <span id="go-score" class="stat-value">0</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">COINS</span>
+              <span id="go-coins" class="stat-value">0</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">BEST</span>
+              <span id="go-best-score" class="stat-value">0</span>
+            </div>
+          </div>
+          <div id="new-best-badge" class="badge hidden">NEW HIGH SCORE!</div>
+          <button id="btn-play-again" class="primary-btn">PLAY AGAIN</button>
+        </div>
+      </div>
+
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
